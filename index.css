@@ -1,0 +1,214 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-navy: #0f274d;
+  --color-on-navy: #ffffff;
+  --color-navy-soft: #edf0ff;
+  --color-on-navy-soft: #0f274d;
+  --color-accent: #f7be1d;
+  --color-on-accent: #251a00;
+  --color-success: #1b6b44;
+  --color-on-success: #ffffff;
+
+  --color-light-primary: #012d1d;
+  --color-light-on-primary: #ffffff;
+  --color-light-primary-container: #1b4332;
+  --color-light-on-primary-container: #ffffff;
+  --color-light-secondary: #193056;
+  --color-light-on-secondary: #ffffff;
+  --color-light-secondary-container: #d7e2ff;
+  --color-light-on-secondary-container: #001a40;
+  --color-light-tertiary: #785a00;
+  --color-light-on-tertiary: #ffffff;
+  --color-light-tertiary-container: #ffdf9a;
+  --color-light-on-tertiary-container: #251a00;
+  --color-light-error: #ba1a1a;
+  --color-light-on-error: #ffffff;
+  --color-light-background: #f9faf6;
+  --color-light-on-background: #1a1c1a;
+  --color-light-surface: #ffffff;
+  --color-light-surface-dim: #dadad7;
+  --color-light-surface-container-low: #f3f4f1;
+  --color-light-surface-container: #eeeeeb;
+  --color-light-surface-container-high: #e2e3e0;
+  --color-light-on-surface: #1a1c1a;
+  --color-light-on-surface-variant: #414844;
+  --color-light-outline: #717973;
+  --color-light-outline-variant: #c1c8c2;
+
+  --color-dark-primary: #a5d0b9;
+  --color-dark-on-primary: #0e3727;
+  --color-dark-primary-container: #1b4332;
+  --color-dark-on-primary-container: #ffffff;
+  --color-dark-secondary: #b1c7f6;
+  --color-dark-on-secondary: #193056;
+  --color-dark-secondary-container: #31476e;
+  --color-dark-on-secondary-container: #d7e2ff;
+  --color-dark-tertiary: #f7be1d;
+  --color-dark-on-tertiary: #3f2e00;
+  --color-dark-tertiary-container: #4d3900;
+  --color-dark-on-tertiary-container: #ffdf9a;
+  --color-dark-error: #ffb4ab;
+  --color-dark-on-error: #690005;
+  --color-dark-background: #121412;
+  --color-dark-on-background: #e2e3e0;
+  --color-dark-surface: #1a1c1a;
+  --color-dark-surface-dim: #121412;
+  --color-dark-surface-container-low: #1e201e;
+  --color-dark-surface-container: #282a29;
+  --color-dark-surface-container-high: #333533;
+  --color-dark-on-surface: #e2e3e0;
+  --color-dark-on-surface-variant: #c1c8c2;
+  --color-dark-outline: #8b938d;
+  --color-dark-outline-variant: #414844;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Spacing */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 24px;
+
+  /* Typography Families */
+  --font-display: "Mulish", sans-serif;
+  --font-headline: "Mulish", sans-serif;
+  --font-title: "Mulish", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+
+  /* Typography Scale */
+  --text-display-lg: 48px;
+  --text-display-lg--line-height: 56px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 800;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 800;
+
+  --text-headline-lg: 34px;
+  --text-headline-lg--line-height: 42px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-lg-mobile: 26px;
+  --text-headline-lg-mobile--line-height: 32px;
+  --text-headline-lg-mobile--letter-spacing: 0px;
+  --text-headline-lg-mobile--font-weight: 700;
+
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 30px;
+  --text-headline-md--letter-spacing: 0px;
+  --text-headline-md--font-weight: 700;
+
+  --text-title-lg: 20px;
+  --text-title-lg--line-height: 28px;
+  --text-title-lg--letter-spacing: 0px;
+  --text-title-lg--font-weight: 700;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 700;
+
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.2px;
+  --text-label-sm--font-weight: 600;
+
+  --text-mono-md: 14px;
+  --text-mono-md--line-height: 20px;
+  --text-mono-md--letter-spacing: 0px;
+  --text-mono-md--font-weight: 600;
+
+  /* Transition Easing */
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+.duration-state-change {
+  transition-duration: 150ms;
+}
+
+.duration-surface-enter {
+  transition-duration: 300ms;
+}
+
+.duration-surface-exit {
+  transition-duration: 180ms;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-family: "Material Symbols Outlined";
+  font-weight: normal;
+  font-style: normal;
+  letter-spacing: normal;
+  text-transform: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+.reveal-section {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 300ms cubic-bezier(0.2, 0, 0, 1),
+    transform 300ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.reveal-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-section {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+dialog::backdrop {
+  background-color: rgba(15, 39, 77, 0.65);
+}
+
+dialog[open] {
+  margin: auto;
+}
